@@ -6,7 +6,7 @@ Version: 1.0
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: vipios 的 Sileo 软件源
-Date: Sat, 05 Dec 2026 21:40:44 +0000
+Date: Sun, 06 Dec 2026 02:53:34 +0000
 MD5Sum:
  78580c1857eeac3cbbe897889beabfc9 32305 Packages
  83d65ce10daf12dbba3db97afdb22edc 14521 Packages.gz
